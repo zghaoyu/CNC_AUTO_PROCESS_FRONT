@@ -1,0 +1,13 @@
+.react-datepicker__input-container > input {
+    width: 5.5rem;
+    height: 2.1rem;
+    border: none;
+    text-indent: 10px;
+}
+
+.react-datepicker__input-container > .kv {
+    width: 9rem;
+    height: 2.1rem;
+    border: none;
+    text-indent: 10px;
+}

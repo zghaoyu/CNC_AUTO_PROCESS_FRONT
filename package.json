@@ -1,0 +1,106 @@
+{
+  "name": "CNCAutomationProcess",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A modern Electron application",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^7.3.6",
+    "@mui/material": "^7.1.1",
+    "@mui/styled-engine-sc": "^7.1.1",
+    "@react-pdf/renderer": "^4.3.1",
+    "@reduxjs/toolkit": "^2.8.2",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@types/jest": "^27.5.2",
+    "@types/node": "^16.18.126",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.6",
+    "axios": "^1.9.0",
+    "data-fns": "^1.1.0",
+    "date-fns": "^4.1.0",
+    "echarts": "^5.6.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3",
+    "jszip": "^3.10.1",
+    "jwt-decode": "^4.0.0",
+    "moment": "^2.30.1",
+    "notistack": "^3.0.2",
+    "react": "^19.1.0",
+    "react-big-calendar": "^1.19.4",
+    "react-datepicker": "^8.4.0",
+    "react-dom": "^19.1.0",
+    "react-dropzone": "^14.3.8",
+    "react-icons": "^5.5.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.6.2",
+    "react-scripts": "5.0.1",
+    "react-super-responsive-table": "^6.0.2",
+    "redux-saga": "^1.3.0",
+    "styled-components": "^6.1.18",
+    "typescript": "^4.9.5",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "electron:start": "concurrently \"npm start\" \"wait-on http://localhost:3000 && electron .\"",
+    "electron:build": "npm run build && electron-builder --win"
+  },
+  "main": "electron/main.js",
+  "homepage": "./",
+  "author": {
+    "name": "STO",
+    "email": "ym_xie@sto-tech.hk"
+  },
+  "build": {
+    "appId": "CNC Automation Process",
+    "productName": "CNC Automation Process",
+    "copyright": "Copyright © 2025 ${author}",
+    "win": {
+      "target": "nsis",
+      "icon": "public/my-electron-app.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "files": [
+      "build/**/*"
+    ]
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/jspdf": "^2.0.0",
+    "@types/react-big-calendar": "^1.16.2",
+    "concurrently": "^9.2.0",
+    "electron": "^37.2.5",
+    "electron-builder": "^26.0.12",
+    "wait-on": "^8.0.4"
+  }
+}
